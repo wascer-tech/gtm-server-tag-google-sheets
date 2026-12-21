@@ -25,15 +25,21 @@ for anyone to use.
 
 ## Fields
 
-| Field | Type | What it does |
-|---|---|---|
-| Type | Radio | Whether the tag appends a row or updates an existing range. |
-| Spreadsheet Name | Text | Name or id of the target spreadsheet. |
-| Sheet Name | Text | Tab inside the spreadsheet. |
-| Rows Range | Text | Range the tag writes to when updating. |
-| Use Optimistic Scenario | Select | Answers without waiting for the write to confirm. |
-| Data | Table | Values written into the row, in column order. |
-| Console Logging | Radio | Controls what the tag logs to the container console. |
+| Field | What it does |
+|---|---|
+| What to do | Add a row or update cells. |
+| Spreadsheet | Name of the spreadsheet in the Google account connected to the container. It is created when it does not exist. |
+| Tab | Tab of the spreadsheet. Empty uses the first one. |
+| Cells | Range in A1 notation, for example `A1:Z1`. |
+| Finish the tag without waiting for Google | The tag shows as fired even when the row is not saved. |
+| Row | One cell per line, in the order of the columns. |
+| Console | When the tag writes to the log. |
+
+## Tests
+
+```
+node test/run.js
+```
 
 ## Requirements
 
